@@ -1,0 +1,12 @@
+node_modules/
+bin/
+obj/
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+*.db
+*.db-shm
+*.db-wal
+.vs/
+.vscode/

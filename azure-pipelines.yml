@@ -1,0 +1,35 @@
+trigger:
+  - main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - task: UseDotNet@2
+    displayName: Install .NET 9 SDK
+    inputs:
+      packageType: sdk
+      version: 9.x
+
+  - task: NodeTool@0
+    displayName: Install Node.js 20
+    inputs:
+      versionSpec: 20.x
+
+  - script: dotnet restore backend/MarshServiceRequest.sln
+    displayName: Restore .NET solution
+
+  - script: dotnet build backend/MarshServiceRequest.sln --configuration Release --no-restore
+    displayName: Build DAL, BLL and Web API
+
+  - script: npm install
+    workingDirectory: frontend
+    displayName: Install React dependencies
+
+  - script: npm run build
+    workingDirectory: frontend
+    displayName: Build React frontend
+
+  - publish: frontend/dist
+    artifact: react-frontend
+    displayName: Publish React build artifact

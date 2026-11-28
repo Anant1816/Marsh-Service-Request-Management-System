@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MarshServiceRequest.DAL", "MarshServiceRequest.DAL\MarshServiceRequest.DAL.csproj", "{8A01E7E1-0860-488A-9F1A-5CBF1BEA7001}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MarshServiceRequest.BLL", "MarshServiceRequest.BLL\MarshServiceRequest.BLL.csproj", "{AC4B18B6-6D7A-4C6F-A294-39B681157F02}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MarshServiceRequest.Api", "MarshServiceRequest.Api\MarshServiceRequest.Api.csproj", "{B03DB847-FBCD-48DE-9907-23A746B1A303}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {8A01E7E1-0860-488A-9F1A-5CBF1BEA7001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {8A01E7E1-0860-488A-9F1A-5CBF1BEA7001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {8A01E7E1-0860-488A-9F1A-5CBF1BEA7001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {8A01E7E1-0860-488A-9F1A-5CBF1BEA7001}.Release|Any CPU.Build.0 = Release|Any CPU
+    {AC4B18B6-6D7A-4C6F-A294-39B681157F02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {AC4B18B6-6D7A-4C6F-A294-39B681157F02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {AC4B18B6-6D7A-4C6F-A294-39B681157F02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {AC4B18B6-6D7A-4C6F-A294-39B681157F02}.Release|Any CPU.Build.0 = Release|Any CPU
+    {B03DB847-FBCD-48DE-9907-23A746B1A303}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {B03DB847-FBCD-48DE-9907-23A746B1A303}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {B03DB847-FBCD-48DE-9907-23A746B1A303}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {B03DB847-FBCD-48DE-9907-23A746B1A303}.Release|Any CPU.Build.0 = Release|Any CPU
+  EndGlobalSection
+EndGlobal
