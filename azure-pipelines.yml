@@ -1,8 +1,9 @@
+
 trigger:
   - main
 
 pool:
-  vmImage: ubuntu-latest
+  name: AnantPool
 
 steps:
   - task: UseDotNet@2
